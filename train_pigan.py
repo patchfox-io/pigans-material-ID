@@ -48,9 +48,9 @@ noise_sampler = NoiseSampler(NOISE_DIM)
 pde = PDE()
 boundary_conditions = BoundaryConditions(bc_data, noise_sampler)
 
-generator_optimizer = tf.keras.optimizers.Adam(lr=LEARNING_RATE, beta_1=0.0,
+generator_optimizer = tf.keras.optimizers.Adam(learning_rate=LEARNING_RATE, beta_1=0.0,
                                                beta_2=0.9)
-discriminator_optimizer = tf.keras.optimizers.Adam(lr=LEARNING_RATE, 
+discriminator_optimizer = tf.keras.optimizers.Adam(learning_rate=LEARNING_RATE, 
                                                    beta_1=0.0, beta_2=0.9)
 
 generator = Generator(input_shape=GEN_INPUT_SHAPE, 
